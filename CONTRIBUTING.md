@@ -1,1 +1,1 @@
-Cannot copy post or disrepute 
+Only me 
